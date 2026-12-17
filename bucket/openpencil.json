@@ -1,16 +1,16 @@
 {
-  "version": "0.9.1",
+  "version": "0.9.4",
   "description": "Open-source AI-native vector design tool",
   "homepage": "https://github.com/zseven-w/openpencil",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zseven-w/openpencil/releases/download/v0.9.1/openpencil-desktop-windows-x86_64.zip",
-      "hash": "9651050e26f6a5c6c1cafa0352a652a31c39c3194443cae9806d8bc720cb3b32"
+      "url": "https://github.com/zseven-w/openpencil/releases/download/v0.9.4/openpencil-desktop-windows-x86_64.zip",
+      "hash": "97f642f8cf2b04bf0148690289d66c297ef071cfc4e50a2b824965fa53adccfb"
     },
     "arm64": {
-      "url": "https://github.com/zseven-w/openpencil/releases/download/v0.9.1/openpencil-desktop-windows-aarch64.zip",
-      "hash": "4e2ca7a9612a62e3f91e253b09929553ff73948f6284ed76dbd09fc46caaf210"
+      "url": "https://github.com/zseven-w/openpencil/releases/download/v0.9.4/openpencil-desktop-windows-aarch64.zip",
+      "hash": "1a207ac19dae932b05e9600e5b6f52f42669be55401365c13cb357fda95ee59b"
     }
   },
   "bin": "openpencil-desktop.exe",
