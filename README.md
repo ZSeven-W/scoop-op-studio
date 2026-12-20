@@ -1,35 +1,28 @@
-# Scoop Bucket for OpenPencil
+# OP Studio · Scoop
 
-Official Scoop bucket for installing OpenPencil on Windows.
-
-This repository contains the Scoop manifest used to distribute OpenPencil, the open-source AI-native vector design tool from ZSeven-W.
+The [OP Studio](https://github.com/ZSeven-W/op-studio) project maintains this Scoop bucket for Windows x64 and ARM64.
 
 ## Install
 
 ```powershell
-scoop bucket add openpencil https://github.com/ZSeven-W/scoop-openpencil
-scoop install openpencil
+scoop bucket add op-studio https://github.com/ZSeven-W/scoop-op-studio
+scoop install op-studio/op-studio
 ```
+
+For the standalone command-line tool, run `scoop install op-studio/op`.
 
 ## Upgrade
 
 ```powershell
-scoop update openpencil
+scoop update op-studio
 ```
+
+Existing installations named `openpencil` still receive updates. Use the package name you installed and avoid installing both desktop entries.
 
 ## Uninstall
 
 ```powershell
-scoop uninstall openpencil
+scoop uninstall op-studio
 ```
 
-## About OpenPencil
-
-OpenPencil is a design-as-code canvas for turning prompts into live UI. Learn more here:
-
-- Main repo: https://github.com/ZSeven-W/openpencil
-- Website: https://op.zseven.tech
-
-## License
-
-The manifest in this repository follows the licensing of the packaged application and repository contents.
+The manifest follows the licence of the packaged application and repository contents.
